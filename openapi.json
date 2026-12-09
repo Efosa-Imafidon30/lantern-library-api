@@ -40,6 +40,10 @@
                 "properties": {
                   "bookId": {
                     "type": "string"
+                  },
+                  "pickupNote": {
+                    "type": "string",
+                    "description": "Optional pickup instructions for the library desk."
                   }
                 },
                 "required": [
