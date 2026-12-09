@@ -2,7 +2,7 @@
   "openapi": "3.0.3",
   "info": {
     "title": "Lantern Library API",
-    "version": "1.0.0"
+    "version": "2.0.0"
   },
   "paths": {
     "/loans": {
@@ -17,14 +17,10 @@
                   "properties": {
                     "loanId": {
                       "type": "string"
-                    },
-                    "dueDate": {
-                      "type": "string"
                     }
                   },
                   "required": [
-                    "loanId",
-                    "dueDate"
+                    "loanId"
                   ]
                 }
               }
@@ -40,10 +36,14 @@
                 "properties": {
                   "bookId": {
                     "type": "string"
+                  },
+                  "memberId": {
+                    "type": "string"
                   }
                 },
                 "required": [
-                  "bookId"
+                  "bookId",
+                  "memberId"
                 ]
               }
             }
