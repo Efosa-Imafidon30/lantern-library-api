@@ -40,10 +40,14 @@
                 "properties": {
                   "bookId": {
                     "type": "string"
+                  },
+                  "branchId": {
+                    "type": "string"
                   }
                 },
                 "required": [
-                  "bookId"
+                  "bookId",
+                  "branchId"
                 ]
               }
             }
